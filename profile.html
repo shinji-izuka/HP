@@ -7,77 +7,49 @@
   <meta name="description" content="Profile of Shinji Izuka, M.D., Ph.D. Training path and career timeline in rheumatology.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&amp;family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..600&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body data-page="profile">
   <div data-site-header></div>
-
-  <main class="page-main">
-    <section class="page-hero">
-      <div class="shell">
-        <div class="page-hero__panel reveal">
-          <div class="page-hero__breadcrumbs">
-            <a href="index.html">Home</a>
-            <span>/</span>
-            <span>Profile</span>
-          </div>
-          <div class="section-kicker">Profile</div>
-          <h1>Clinical training, doctoral research, and translational focus.</h1>
-          <p>Public profiles show a consistent path from clinical practice into multi-omics rheumatology research.</p>
-        </div>
+  <main id="main">
+    <section class="title">
+      <h1>Profile</h1>
+      <p>Physician-scientist in the Department of Allergy and Rheumatology, The University of Tokyo Hospital.</p>
+    </section>
+    <section class="band about" style="padding-top:0">
+      <img src="portrait.jpg" width="1170" height="1262" alt="Portrait of Shinji Izuka">
+      <div>
+        <h2>From patient care to multi-omics</h2>
+        <p>Shinji Izuka, M.D., Ph.D., graduated from Tottori University in 2016 and trained at the National Center for Global Health and Medicine before starting doctoral research at The University of Tokyo in 2021, supported by a JSPS DC1 fellowship.</p>
+        <p>The research links differences between patients with immune phenotyping, transcriptomics and computational analysis.</p>
       </div>
     </section>
-
-    <section class="section">
-      <div class="shell">
-        <div class="story-grid">
-          <article class="story-panel reveal">
-            <div class="section-kicker">Overview</div>
-            <h2 class="story-title">A physician-scientist path grounded in patient care.</h2>
-            <p class="story-copy">
-              Public University of Tokyo material describes graduation from Tottori University in 2016, early clinical training at the National Center for Global Health and Medicine, doctoral work beginning in 2021, and a JSPS DC1 fellowship from 2022 to 2025.
-            </p>
-            <p class="story-copy">
-              The current profile centers on translational rheumatology, linking patient heterogeneity with immune phenotyping, transcriptomics, and computational analysis.
-            </p>
-          </article>
-
-          <div class="side-stack">
-            <article class="mini-card reveal">
-              <div class="mini-label">Affiliation</div>
-              <strong>The University of Tokyo Hospital</strong>
-              <p class="mini-note">Department of Allergy &amp; Rheumatology.</p>
-            </article>
-            <article class="mini-card reveal">
-              <div class="mini-label">Degree</div>
-              <strong>M.D., Ph.D.</strong>
-              <p class="mini-note">Clinical and academic training combined.</p>
-            </article>
-            <article class="mini-card reveal">
-              <div class="mini-label">Research Style</div>
-              <strong>Clinic to omics to translation</strong>
-              <p class="mini-note">Built around disease stratification and precision medicine.</p>
-            </article>
-          </div>
-        </div>
-      </div>
+    <figure class="wide">
+      <img src="images/yasuda-auditorium.jpg" width="2400" height="1358" alt="Yasuda Auditorium at The University of Tokyo, seen at dusk along an avenue of bare ginkgo trees" loading="lazy">
+      <figcaption>Yasuda Auditorium, The University of Tokyo. Photo: DotStik, Pixabay (CC0)</figcaption>
+    </figure>
+    <section class="band">
+      <div class="head"><h2>Career</h2></div>
+      <ol class="rows" id="profile-timeline"></ol>
     </section>
-
-    <section class="section">
-      <div class="shell">
-        <div class="section-panel">
-          <div class="section-heading reveal">
-            <div class="section-kicker">Timeline</div>
-            <h2 class="section-title">Selected milestones.</h2>
-          </div>
-          <div class="timeline-list" id="profile-timeline"></div>
-        </div>
-      </div>
+    <section class="band">
+      <div class="head"><h2>Certifications</h2></div>
+      <ol class="rows compact" id="qualifications-list"></ol>
+    </section>
+    <section class="band">
+      <div class="head"><h2>Beyond the clinic</h2><a class="more" href="https://www.instagram.com/sshinji__/" target="_blank" rel="noopener noreferrer">Instagram</a></div>
+      <ul class="photos">
+        <li><img src="images/travel-oxford.jpg" width="982" height="655" alt="A long Victorian Gothic college building in Oxford under a blue sky" loading="lazy"><span>Oxford</span></li>
+        <li><img src="images/travel-chicago.jpg" width="982" height="655" alt="Chicago skyscrapers seen from above, with Lake Michigan behind" loading="lazy"><span>Chicago</span></li>
+        <li><img src="images/travel-paris.jpg" width="982" height="655" alt="Paris at night from above, with the Eiffel Tower lit" loading="lazy"><span>Paris</span></li>
+        <li><img src="images/travel-washington.jpg" width="982" height="655" alt="The Washington Monument and its reflection in still water" loading="lazy"><span>Washington, D.C.</span></li>
+        <li><img src="images/travel-florence.jpg" width="982" height="655" alt="Florence and its cathedral dome seen over green leaves" loading="lazy"><span>Florence</span></li>
+        <li><img src="images/travel-kyoto.jpg" width="982" height="655" alt="A narrow lane of wooden houses in Kyoto" loading="lazy"><span>Kyoto</span></li>
+      </ul>
     </section>
   </main>
-
   <div data-site-footer></div>
-  <script src="site.js" defer></script>
+  <script src="site.js"></script>
 </body>
 </html>

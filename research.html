@@ -7,104 +7,42 @@
   <meta name="description" content="Research areas of Shinji Izuka across myositis, SLE, multi-omics, machine learning, and translational rheumatology.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&amp;family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..600&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body data-page="research">
   <div data-site-header></div>
-
-  <main class="page-main">
-    <section class="page-hero">
-      <div class="shell">
-        <div class="page-hero__panel page-hero__panel--visual reveal" style="background-image:url('https://images.pexels.com/photos/3938023/pexels-photo-3938023.jpeg?auto=compress&cs=tinysrgb&w=1400&q=70')">
-          <div class="page-hero__breadcrumbs">
-            <a href="index.html">Home</a>
-            <span>/</span>
-            <span>Research</span>
-          </div>
-          <div class="section-kicker">Research</div>
-          <h1>Precision rheumatology shaped by multi-omics.</h1>
-          <p>The work focuses on disease heterogeneity, immune profiling, tissue biology, and computational stratification.</p>
-        </div>
+  <main id="main">
+    <section class="title">
+      <h1>Research</h1>
+      <p>Precision rheumatology shaped by multi-omics: disease heterogeneity, immune profiling, tissue biology and computational stratification.</p>
+    </section>
+    <section class="band" style="padding-top:0">
+      <div class="flow">
+        <ol class="flow-steps">
+          <li><button type="button" aria-pressed="true"><strong>Patient cohorts</strong><span>Clinical phenotyping and biobanking in myositis, SLE and related autoimmune diseases.</span></button></li>
+          <li><button type="button" aria-pressed="false"><strong>Multi-omics profiling</strong><span>Blood immunophenotyping with bulk and single-cell transcriptomics, across disease states and tissues.</span></button></li>
+          <li><button type="button" aria-pressed="false"><strong>Computational analysis</strong><span>Machine learning and cross-cohort validation to find stable subgroups and biomarker signatures.</span></button></li>
+          <li><button type="button" aria-pressed="false"><strong>Clinical translation</strong><span>Linking molecular subgroups to treatment response, prognosis and consensus frameworks.</span></button></li>
+        </ol>
+        <figure>
+          <canvas role="img" aria-label="Particles of light forming floating cells, layered data landscapes, a map of cell clusters and four diverging streams."></canvas>
+          <figcaption>Artistic illustration, not study data.</figcaption>
+        </figure>
       </div>
     </section>
-
-    <section class="section">
-      <div class="shell">
-        <div class="section-heading reveal">
-          <div class="section-kicker">Themes</div>
-          <h2 class="section-title">Core research areas.</h2>
-        </div>
-        <div class="theme-grid" id="research-themes"></div>
-      </div>
+    <section class="band">
+      <div class="head"><h2>Research areas</h2></div>
+      <ul class="themes" id="research-themes"></ul>
+      <p class="fine">Images are computer-generated illustrations, not patient samples or study data.</p>
     </section>
-
-    <section class="section section--ink">
-      <div class="shell">
-        <div class="section-panel section-panel--ink">
-          <div class="section-heading reveal">
-            <div class="section-kicker">Research Approach</div>
-            <h2 class="section-title">From patient to mechanism to precision care.</h2>
-          </div>
-          <div class="process-grid">
-            <div class="process-step reveal">
-              <div class="process-step__number">1</div>
-              <h3>Patient Cohorts</h3>
-              <p>Clinical phenotyping, biobanking, and deep characterisation of myositis, SLE, and related autoimmune diseases in specialist rheumatology centres.</p>
-            </div>
-            <div class="process-step reveal">
-              <div class="process-step__number">2</div>
-              <h3>Multi-Omics Profiling</h3>
-              <p>Paired peripheral blood immunophenotyping, bulk and single-cell transcriptomics, and integrative analysis across disease states and tissue compartments.</p>
-            </div>
-            <div class="process-step reveal">
-              <div class="process-step__number">3</div>
-              <h3>Computational Analysis</h3>
-              <p>Machine learning classification, dimensionality reduction, pathway enrichment, and cross-cohort validation to identify stable disease subgroups and biomarker signatures.</p>
-            </div>
-            <div class="process-step reveal">
-              <div class="process-step__number">4</div>
-              <h3>Clinical Translation</h3>
-              <p>Linking molecular stratification to treatment response, prognostic prediction, and consensus frameworks for precision rheumatology practice worldwide.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="shell">
-        <div class="split-grid">
-          <div class="section-panel">
-            <div class="section-heading reveal">
-              <div class="section-kicker">Current Programs</div>
-              <h2 class="section-title">Grant-backed directions.</h2>
-            </div>
-            <div class="book-list" id="research-grants"></div>
-          </div>
-
-          <div class="section-panel">
-            <div class="section-heading reveal">
-              <div class="section-kicker">Keywords</div>
-              <h2 class="section-title">Methods and disease areas.</h2>
-            </div>
-            <div class="tag-row reveal">
-              <span class="tag">myositis</span>
-              <span class="tag">SLE</span>
-              <span class="tag">multi-omics</span>
-              <span class="tag">immune phenotyping</span>
-              <span class="tag">tissue transcriptome</span>
-              <span class="tag">bioinformatics</span>
-              <span class="tag">machine learning</span>
-              <span class="tag">precision medicine</span>
-            </div>
-          </div>
-        </div>
-      </div>
+    <section class="band">
+      <div class="head"><h2>Funded projects</h2></div>
+      <ol class="rows" id="grants-list"></ol>
     </section>
   </main>
-
   <div data-site-footer></div>
-  <script src="site.js" defer></script>
+  <script src="field.js"></script>
+  <script src="site.js"></script>
 </body>
 </html>
